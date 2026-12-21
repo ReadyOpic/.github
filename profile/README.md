@@ -50,6 +50,15 @@ Backend|Security|Database|Deployment|AI
 - AI : Google Gemini
 ```
 &#8594;&nbsp;&nbsp;***BE Version***&nbsp;:&nbsp;&nbsp;Java 25, Spring Boot 4.2.0
+
+## Database
+<img  src="https://github.com/user-attachments/assets/5032d1d7-9b69-4d20-b5a2-a062f4087e8a">
+<br><br>
+
+## Architecture
+<img src="https://github.com/user-attachments/assets/1eefb7c6-ec29-4911-9075-dc5090ee9487">
+<br><br>
+
 ### Structure
 ```
 ## Backend ##
