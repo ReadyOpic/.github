@@ -50,6 +50,7 @@ Backend|Security|Database|Deployment|AI
 - AI : Google Gemini
 ```
 &#8594;&nbsp;&nbsp;***BE Version***&nbsp;:&nbsp;&nbsp;Java 25, Spring Boot 4.2.0
+<br>&#8594;&nbsp;&nbsp;***FE Version***&nbsp;:&nbsp;&nbsp;Node 22, React 19.3.1
 
 ## Database
 <img  src="https://github.com/user-attachments/assets/5032d1d7-9b69-4d20-b5a2-a062f4087e8a">
