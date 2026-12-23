@@ -9,7 +9,7 @@
 </div>
 <br>
 <div align="center">
-    <a href="https://https://github.com/ReadyOpic/backend"><strong>Backend Repo »</strong></a> <br>
+    <a href="https://github.com/ReadyOpic/backend"><strong>Backend Repo »</strong></a> <br>
     <a href="https://github.com/ReadyOpic/frontend"><strong>Frontend Repo »</strong></a>
   </p>
 </div>
